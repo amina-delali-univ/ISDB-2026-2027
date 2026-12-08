@@ -60,7 +60,7 @@
  
   
   - [Tutorial 5](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%205%20-2026-2027.pdf)
-  - [Tutorial 5 - solutions- part -1](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%205%20-2026-2027%20Solutions-part-1.pdf)
+  - [Tutorial 5 - solutions](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%205%20-2026-2027%20Solutions.pdf)
  
   - [Tutorial 6](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%206%20-%202026%20-%202027.pdf)
 
