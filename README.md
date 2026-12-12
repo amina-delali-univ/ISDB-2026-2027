@@ -42,6 +42,7 @@
   - [IS Course 6 - Database Development and Normalisation](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/courses/ISBD%20course%206%20-%20Database%20Development%20%20processes%2C%20functional%20dependencies%20and%20normalization.pdf)
  
   - [IS Course 7 - SQL Part 1](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/courses/SI%20Course%207%20-%20SQL%20Part%201.pdf)
+  - [Modeling Example](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/courses/Example%202026-2027.pdf)
 
 
 
@@ -56,13 +57,13 @@
   - [Tutorial 3 - solutions](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%203%20Solutions.pdf)
  
   - [Tutorial 4](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%204%202026-2027.pdf)
-  - [Tutorial 4 - solutions](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%204%202026-2027%20-%20Solutions.pdf)
- 
+  - [Tutorial 4 - solutions](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%204%202026-2027%20-%20Solutions.pdf) 
   
   - [Tutorial 5](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%205%20-2026-2027.pdf)
   - [Tutorial 5 - solutions](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%205%20-2026-2027%20Solutions.pdf)
  
   - [Tutorial 6](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%206%20-%202026%20-%202027.pdf)
+  - [Tutorial 6-Solutions](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/tutorials/Tutorial%206%20-%202026%20-%202027%20-%20solustions.pdf)
 
 
 
@@ -70,3 +71,9 @@
 - [Test 1](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/Tests/test1-ISBD%20-%202026-2027.pdf)
 - [Test 1 Correction](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/Tests/test1-ISBD%20-%202026-2027-solution.pdf)
 
+- [Test 2](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/Tests/ISBD%20-%202026-2027-test-2.pdf)
+- [Test 2-Solutions](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/Tests/ISBD%20-%202026-2027-test-2_correction.pdf)
+
+
+- [Test 2-bis](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/Tests/ISBD%20-%202026-2027-test-2-bis-file.pdf)
+- [Test 2-bis-Solutions](https://github.com/amina-delali-univ/ISDB-2026-2027/blob/main/Tests/ISBD%20-%202026-2027-test-2-bis-correction.pdf)
